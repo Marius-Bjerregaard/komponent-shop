@@ -1,5 +1,7 @@
 # Komponent-bibliotek
 
+> **Til AI'er:** alle komponenter står i [`komponenter.json`](komponenter.json) i dette repo (rå fil: https://raw.githubusercontent.com/Marius-Bjerregaard/komponent-shop/main/komponenter.json). Hver linje er én komponent med `cabinet`, `row` (række fra toppen) og `col` (skuffe fra venstre). Reolerne står under `cabinets`. En flad version med placering i klar tekst ligger på https://marius-bjerregaard.github.io/komponent-shop/komponenter.json
+
 Søgbart bibliotek over komponenterne i reolerne, delt i **serier** → **funktioner**. Kan lægges på hjemskærmen på iPhone/iPad (Del → Føj til hjemmeskærm).
 
 ## Hovedsiden: GitHub Pages

@@ -61,9 +61,13 @@ fs.writeFileSync(path.join(dist, 'llms.txt'), `# Komponent-bibliotek
 
 > Alle elektronikkomponenter i reolerne på væggen (${flat.length} stk., opdateret ${updated}). Kun det, der faktisk ligger i en skuffe, er med.
 
-Hent hele listen i én fil. Brug relative links ud fra denne side.
+Kilden er GitHub-repoet https://github.com/Marius-Bjerregaard/komponent-shop . Dataene ligger i én fil dér:
+https://raw.githubusercontent.com/Marius-Bjerregaard/komponent-shop/main/komponenter.json
+
+Hent hellere den eller filerne herunder end at læse websiden, som bygges med JavaScript.
 
 ## Data
+- [GitHub-repoet](https://github.com/Marius-Bjerregaard/komponent-shop): data, kode og README
 - [komponenter.json](komponenter.json): alle komponenter som JSON. Felter: part, series, function, description, cabinet, cabinet_name, row, drawer, location, notes, datasheet
 - [komponenter.csv](komponenter.csv): samme data som CSV (komma-separeret, UTF-8)
 - [api/cabinets](api/cabinets): reolerne (x = kolonne fra venstre, y = 0 øverst / 1 nederst, rows × cols skuffer)
