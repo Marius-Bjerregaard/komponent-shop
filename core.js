@@ -22,7 +22,7 @@ export function datasheetsFor(c, map = {}) {
   if (!v) return [];
   return (Array.isArray(v) ? v : [v]).map((x, i) => typeof x === 'string' ? { title: i ? 'Datablad ' + (i + 1) : 'Datablad', url: x } : { title: x.title || 'Datablad', url: x.url });
 }
-const normMap = m => Object.fromEntries(Object.entries(m || {}).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [norm(k), v]));
+export const normMap = m => Object.fromEntries(Object.entries(m || {}).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [norm(k), v]));
 
 // db: { layoutVersion, series, cabinets, components }
 // save(db): gemmer hele databasen. backup(db, version): valgfri kopi før migrering.

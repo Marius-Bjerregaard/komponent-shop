@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createLibrary, shelvesFromFiles, datasheetsFor } from '../core.js';
+import { createLibrary, shelvesFromFiles, datasheetsFor, normMap } from '../core.js';
 import { readData, validate } from './data.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -37,7 +37,7 @@ for (const [file, p] of Object.entries(endpoints)) {
 fs.writeFileSync(path.join(dist, '.nojekyll'), '');
 
 // Filer til AI'er og scripts: hele listen i én fil, flad og selvforklarende.
-const ds = JSON.parse(fs.readFileSync(path.join(root, 'datablade.json'), 'utf8'));
+const ds = normMap(JSON.parse(fs.readFileSync(path.join(root, 'datablade.json'), 'utf8')));
 const seriesName = Object.fromEntries(db.series.map(s => [s.id, s.name]));
 const cabById = Object.fromEntries(db.cabinets.map(k => [k.id, k]));
 const flat = [...db.components].sort((a, b) => {

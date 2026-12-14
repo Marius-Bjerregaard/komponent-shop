@@ -1870,12 +1870,6 @@
    "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/hip4082-datasheet.pdf"
   }
  ],
- "IRF530": [
-  {
-   "title": "Datablad",
-   "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/IRF530.pdf"
-  }
- ],
  "IRF540": [
   {
    "title": "Datablad",
@@ -2032,12 +2026,6 @@
    "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/mc7800-d.pdf"
   }
  ],
- "LM7810": [
-  {
-   "title": "Datablad",
-   "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/mc7800-d.pdf"
-  }
- ],
  "LM7812": [
   {
    "title": "Datablad",
@@ -2045,12 +2033,6 @@
   }
  ],
  "LM7815": [
-  {
-   "title": "Datablad",
-   "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/mc7800-d.pdf"
-  }
- ],
- "LM7820": [
   {
    "title": "Datablad",
    "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/mc7800-d.pdf"
@@ -2504,18 +2486,6 @@
   {
    "title": "Datablad",
    "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/tip140-d.pdf"
-  }
- ],
- "BC108": [
-  {
-   "title": "Datablad",
-   "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/bc107.pdf"
-  }
- ],
- "BC109": [
-  {
-   "title": "Datablad",
-   "url": "https://marius-bjerregaard.github.io/komponent-datablade/datablade/bc107.pdf"
   }
  ],
  "1.5KE7V5": [
