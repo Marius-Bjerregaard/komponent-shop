@@ -116,9 +116,18 @@ function renderWall(res,filtered){
       const m=at[k.id+'|'+r+'|'+c];
       cells+=m?`<button class="d${hit.has(m.id)?' hit':''}" data-id="${m.id}" style="--col:${ser(m.series).color}" title="${esc(m.description)}">${esc(m.part)}</button>`:`<div class="d e" title="Tom skuffe – række ${r}, skuffe ${c}">tom</div>`;
     }
-    return `<div class="cab" style="--n:${k.cols};--r:${k.rows};--col:${k.series?ser(k.series).color:'#555'}"><h4>${esc(k.name)}</h4><div class="g">${cells}</div></div>`;
+    return `<div class="cab" data-cab="${k.id}" style="--n:${k.cols};--r:${k.rows};--col:${k.series?ser(k.series).color:'#555'}"><h4>${esc(k.name)}</h4><div class="g">${cells}</div></div>`;
   }).join('')+`</div>`).join('');
   if(filtered){const f=$('wall').querySelector('.hit');if(f)f.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})}
+  else if(!wallStarted){wallStarted=true;startWall()}
+}
+// Start ved den første modstandsreol, selv om der står reoler til venstre for den.
+let wallStarted=false;
+function startWall(){
+  const w=$('wall'),k=w.querySelector('[data-cab="res1-top"]');
+  if(!k||w.hidden) {wallStarted=false;return}
+  const col=k.closest('.colm');
+  w.scrollLeft=col.offsetLeft-w.offsetLeft-16;
 }
 function renderList(res){
   let html='';
