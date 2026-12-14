@@ -5,6 +5,13 @@ Søgbart bibliotek over komponenterne i reolerne, delt i **serier** → **funkti
 ## Hovedsiden: GitHub Pages
 Siden ligger på **https://marius-bjerregaard.github.io/komponent-shop/** og bygges ud fra `komponenter.json` i dette repo. Den virker uden server, database eller eget domæne.
 
+### Hent alle komponenter (fx til en AI)
+- https://marius-bjerregaard.github.io/komponent-shop/llms.txt beskriver filerne
+- https://marius-bjerregaard.github.io/komponent-shop/komponenter.json har hele listen i én fil med placering i klar tekst
+- https://marius-bjerregaard.github.io/komponent-shop/komponenter.csv har det samme som CSV
+
+Filerne laves automatisk ud fra `komponenter.json` i repoet, hver gang siden bygges.
+
 ### Ret komponenter
 Alle data ligger i `komponenter.json`, én komponent pr. linje:
 ```json
